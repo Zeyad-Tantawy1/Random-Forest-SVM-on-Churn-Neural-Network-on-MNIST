@@ -38,4 +38,4 @@ jupyter notebook "Level_3.ipynb"
 
 ---
 
-Built by **Zeyad Tantawy** as part of the Codveda Machine Learning internship (Level 3) · [LinkedIn](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/) · [GitHub](https://github.com/Zeyad-Tantawy1)
+Built by **Zeyad Tantawy** as part of the Codveda Machine Learning internship (Level 3) · [LinkedIn](https://www.linkedin.com/in/zeyad-tantawy/) · [GitHub](https://github.com/Zeyad-Tantawy1)
